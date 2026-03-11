@@ -1,0 +1,15 @@
+{
+  "language": "python",
+  "enable_internet": true,
+  "enable_gpu": false,
+  "dataset_sources": [
+    "oaslananka/opencv-playground-runtime-shared"
+  ],
+  "id": "oaslananka/opencv-playground-01-image-color-blur",
+  "kernel_type": "notebook",
+  "competition_sources": [],
+  "is_private": false,
+  "title": "OpenCV Playground 01-image-color-blur",
+  "kernel_sources": [],
+  "code_file": "opencv-playground-01-image-color-blur.ipynb"
+}
